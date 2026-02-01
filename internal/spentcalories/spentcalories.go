@@ -102,7 +102,7 @@ func TrainingInfo(data string, weight, height float64) (string, error) {
 			fmt.Sprintf("Сожгли калорий: %.2f", spentWalkingCalories))
 		message += msg
 	default:
-		return "", errors.New("Неизвестный тип тренировки")
+		return "", errors.New("неизвестный тип тренировки")
 	}
 	return message, nil
 }
